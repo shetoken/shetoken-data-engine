@@ -2,12 +2,12 @@
   "description": "SHEtoken Women's Rights Prediction Markets",
   "total_markets": 15,
   "categories": [
-    "IMPACT",
     "WADI_SECTOR",
+    "SVI_LAW",
     "GPI_CORP",
     "WEI_COUNTRY",
-    "WEI_STATE",
-    "SVI_LAW"
+    "IMPACT",
+    "WEI_STATE"
   ],
   "markets": [
     {
