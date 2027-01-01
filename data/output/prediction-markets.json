@@ -3,11 +3,11 @@
   "total_markets": 15,
   "categories": [
     "WADI_SECTOR",
-    "SVI_LAW",
-    "GPI_CORP",
-    "WEI_COUNTRY",
     "IMPACT",
-    "WEI_STATE"
+    "GPI_CORP",
+    "WEI_STATE",
+    "SVI_LAW",
+    "WEI_COUNTRY"
   ],
   "markets": [
     {

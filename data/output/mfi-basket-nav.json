@@ -5,11 +5,11 @@
   "total_portfolio_bn": 10.28,
   "weighted_yield_pct": 6.94,
   "nav": {
-    "nav_per_token": 106.6523,
+    "nav_per_token": 100.0199,
     "base_nav": 100.0,
-    "accrued_interest": 6.6523,
+    "accrued_interest": 0.0199,
     "annualised_yield_pct": 7.25,
-    "as_of": "2026-12-01T22:04:07.348251+00:00",
+    "as_of": "2027-01-01T11:58:52.654913+00:00",
     "next_rebalance": "Quarterly — aligned with WEI signal updates"
   },
   "rebalancing": {
